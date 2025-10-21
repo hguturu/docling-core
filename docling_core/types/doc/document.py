@@ -926,6 +926,7 @@ class ProvenanceItem(BaseModel):
     page_no: int
     bbox: BoundingBox
     charspan: Tuple[int, int]
+    xpath: str | None = None
 
 
 class ContentLayer(str, Enum):
